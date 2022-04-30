@@ -5,7 +5,7 @@ public class DBManager {
 	private static final String DRIVER = "oracle.jdbc.driver.OracleDriver";
 
 	/* 接続するDBURL /
-	private static final String URL = " jdbc:oracle:thin:@//xxx:1521:orcl";
+	private static final String URL = "jdbc:oracle:thin:@xxx:1521:orcl";
 	
    /* DB 接続するためのユーザ名 /
 	private static final String USER_NAME = "hr";
