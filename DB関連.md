@@ -1,0 +1,9 @@
+### Macchinettaでのpostgres設定
+
+```
+database=postgres
+database.url=jdbc:postgresql://localhost:5432/postgres
+database.username=postgres
+database.password=postgres
+database.driverClassName=org.postgresql.Driver
+```
