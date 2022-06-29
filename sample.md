@@ -1,3 +1,5 @@
+
+```
 mvn archetype:generate -B^
  -DarchetypeGroupId=com.github.macchinetta.blank^
  -DarchetypeArtifactId=macchinetta-web-blank-noorm-thymeleaf-archetype^
@@ -117,3 +119,5 @@ https://github.com/spring-projects/spring-framework/issues/19081#issuecomment-45
 これは、標準の{@code commons-logging} jarが誤ってクラスパス上に存在し、標準の{@code LogFactory}クラスがそのMETA-INFサービスを発見してしまう場合に適用されます。
  この実装は単にSpringの共通の{@link Log}ファクトリーメソッドにデリゲートしています。
  https://github.com/spring-projects/spring-framework/blob/main/spring-jcl/src/main/java/org/apache/commons/logging/LogFactoryService.java
+
+```
